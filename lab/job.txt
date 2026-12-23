@@ -1,0 +1,38 @@
+job 001-first-look
+need 0.1.2
+note where the time goes on this machine, part by part, at four zooms; and whether the river is there
+frames 28
+warm 8
+rounds 2
+base quality=1 res=50
+view close scene=1 sim=3.5 dist=22 pitch=24
+view war scene=4 sim=10 dist=60
+view far scene=4 sim=10 dist=190
+try base
+try noshadows shadows=0 canopy=0
+try nocanopy canopy=0
+try grass118 grassreach=1
+try nograss grass=0
+try norelief relief=0
+try noocclusion ssao=0
+try nobloom bloom=0
+try noedges fxaa=0
+try flatground def.X_FLATGROUND=1
+try plaintex def.X_PLAINTEX=1
+try fewlayers def.X_FEWLAYERS=1
+try onetap def.X_ONETAP=1
+try nocloud def.X_NOCLOUD=1
+try nolights def.X_NOLIGHTS=1
+try nofog def.X_NOFOG=1
+try flatsolid def.X_FLATSOLID=1
+try hardsmoke soft=0
+try noeffects effects=0
+try res75 res=75
+try res100 res=100
+shot close
+shot war
+shot far
+shot war crop=1
+water
+play war scene=4 sim=1 dist=35 far=150 seconds=14
+play paced scene=4 sim=1 dist=35 far=150 seconds=8 vsync=1
