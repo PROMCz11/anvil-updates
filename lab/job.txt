@@ -1,6 +1,6 @@
-job 007-new-units
-need 0.2.0
-note what the nine prototypes cost: the dome, the squad's fire, the flock, the big battle
+job 008-new-units
+need 0.2.1
+note again, the lab now knows the new scenes: what the nine prototypes cost: the dome, the squad's fire, the flock, the big battle
 frames 24
 warm 8
 rounds 2
@@ -15,7 +15,7 @@ view all scene=9 sim=9 dist=90 pitch=34 yaw=-76
 try base
 try noeffects effects=0
 try nolights def.X_NOLIGHTS=1
-try coarse pxpertri=6
+try nodomes domes=0
 try nosolid solid=0
 shot lineup
 shot dome
