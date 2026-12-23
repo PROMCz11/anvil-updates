@@ -1,6 +1,6 @@
-job 022-forge
-need 0.3.2
-note the black shore against the valley (takes over jobs 020 and 021), whether sea and grass are really drawn, and what the new units cost
+job 023-wings
+need 0.3.3
+note the black shore against the valley (takes over jobs 020 to 022), whether sea and grass are really drawn, and what the new units cost
 frames 20
 warm 6
 rounds 1
@@ -23,6 +23,7 @@ play shield map=1 scene=11 sim=1 dist=45 far=110 seconds=12 vsync=1
 play shoreall map=1 scene=9 sim=1 dist=45 far=110 seconds=12 vsync=1
 play shield50 map=1 scene=11 sim=1 dist=45 far=110 seconds=12 vsync=1 res=50
 play ladle map=1 scene=12 sim=1 dist=45 far=110 seconds=12 vsync=1
+play storm map=1 scene=14 sim=1 dist=45 far=110 seconds=12 vsync=1
 play valleywar scene=4 sim=1 dist=45 far=110 seconds=12 vsync=1
 shot beach
 shot sea
