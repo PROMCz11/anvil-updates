@@ -1,18 +1,21 @@
-job 015-pacing
-need 0.2.8
-note keeping step with the screen by hand (vsync 3) against the driver (2), and whether Windows puts the picture together with the desktop
+job 016-all-scenes
+need 0.2.9
+note every sandbox scene as a player gets it, at the screen's pace, from a usual height
 frames 12
 warm 6
 rounds 1
 base quality=1 res=50
-view war scene=4 sim=10 dist=60
+view blades scene=8 sim=9 dist=60 pitch=36
+view flak scene=7 sim=6 dist=60 pitch=36
+view dome scene=6 sim=7 dist=60 pitch=36
 try base
-play warfree scene=4 sim=1 dist=35 far=150 seconds=8
-play warstrict scene=4 sim=1 dist=35 far=150 seconds=12 vsync=2
-play warhand scene=4 sim=1 dist=35 far=150 seconds=12 vsync=3
-play allstrict scene=9 sim=1 dist=35 far=150 seconds=14 vsync=2
-play allhand scene=9 sim=1 dist=35 far=150 seconds=14 vsync=3
-play brawlstrict scene=4 sim=1 dist=25 far=45 seconds=12 vsync=2
-play brawlhand scene=4 sim=1 dist=25 far=45 seconds=12 vsync=3
-play war60strict scene=4 sim=1 dist=35 far=150 seconds=12 res=60 vsync=2
-play war60hand scene=4 sim=1 dist=35 far=150 seconds=12 res=60 vsync=3
+play lineup scene=0 sim=1 dist=45 far=90 seconds=9 vsync=1
+play forge scene=1 sim=1 dist=45 far=90 seconds=9 vsync=1
+play air scene=2 sim=1 dist=45 far=90 seconds=9 vsync=1
+play theft scene=3 sim=1 dist=45 far=90 seconds=9 vsync=1
+play war scene=4 sim=1 dist=45 far=90 seconds=9 vsync=1
+play new scene=5 sim=1 dist=45 far=90 seconds=9 vsync=1
+play dome scene=6 sim=1 dist=45 far=90 seconds=9 vsync=1
+play flak scene=7 sim=1 dist=45 far=90 seconds=9 vsync=1
+play blades scene=8 sim=1 dist=45 far=90 seconds=9 vsync=1
+play every scene=9 sim=1 dist=45 far=90 seconds=9 vsync=1
