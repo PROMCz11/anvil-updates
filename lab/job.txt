@@ -1,6 +1,6 @@
-job 012-base-instance
-need 0.2.5
-note one set of instance pointers a group; does the processor still stand waiting in the biggest battle
+job 013-probes
+need 0.2.6
+note the stopwatch no longer stops the processor; how much can a kept ground picture and a simpler smoke save at most
 frames 24
 warm 8
 rounds 2
@@ -10,10 +10,12 @@ view war scene=4 sim=10 dist=60
 view brawl scene=4 sim=14 dist=30 pitch=30
 view all scene=9 sim=9 dist=90 pitch=34 yaw=-76
 try base
+try onetex def.X_ONETEX=1
+try flatground def.X_FLATGROUND=1
+try plainsmoke def.X_PLAINSMOKE=1
+try smokez smokez=0
 try nofirst depthfirst=0
-try pointed baseinstance=0
-try kick kick=1
-try bare baseinstance=0 depthfirst=0
 play war scene=4 sim=1 dist=35 far=150 seconds=12
 play all scene=9 sim=1 dist=35 far=150 seconds=14
 play allpaced scene=9 sim=1 dist=35 far=150 seconds=10 vsync=1
+play brawl scene=4 sim=1 dist=25 far=45 seconds=12
