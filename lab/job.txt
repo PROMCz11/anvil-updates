@@ -1,21 +1,35 @@
-job 016-all-scenes
-need 0.2.9
-note every sandbox scene as a player gets it, at the screen's pace, from a usual height
-frames 12
-warm 6
-rounds 1
-base quality=1 res=50
-view blades scene=8 sim=9 dist=60 pitch=36
-view flak scene=7 sim=6 dist=60 pitch=36
-view dome scene=6 sim=7 dist=60 pitch=36
+job 017-seen
+need 0.2.10
+note how much of the grass and the creek reaches the screen, from twelve directions, with one thing switched off at a time
+frames 8
+warm 4
+rounds 0
+seen
+base quality=1 res=60
+view y0 scene=0 sim=1 x=45 z=30 dist=80 pitch=30 yaw=0
+view y30 scene=0 sim=1 x=45 z=30 dist=80 pitch=30 yaw=30
+view y60 scene=0 sim=1 x=45 z=30 dist=80 pitch=30 yaw=60
+view y90 scene=0 sim=1 x=45 z=30 dist=80 pitch=30 yaw=90
+view y120 scene=0 sim=1 x=45 z=30 dist=80 pitch=30 yaw=120
+view y150 scene=0 sim=1 x=45 z=30 dist=80 pitch=30 yaw=150
+view y180 scene=0 sim=1 x=45 z=30 dist=80 pitch=30 yaw=180
+view y210 scene=0 sim=1 x=45 z=30 dist=80 pitch=30 yaw=210
+view y240 scene=0 sim=1 x=45 z=30 dist=80 pitch=30 yaw=240
+view y270 scene=0 sim=1 x=45 z=30 dist=80 pitch=30 yaw=270
+view y300 scene=0 sim=1 x=45 z=30 dist=80 pitch=30 yaw=300
+view y330 scene=0 sim=1 x=45 z=30 dist=80 pitch=30 yaw=330
 try base
-play lineup scene=0 sim=1 dist=45 far=90 seconds=9 vsync=1
-play forge scene=1 sim=1 dist=45 far=90 seconds=9 vsync=1
-play air scene=2 sim=1 dist=45 far=90 seconds=9 vsync=1
-play theft scene=3 sim=1 dist=45 far=90 seconds=9 vsync=1
-play war scene=4 sim=1 dist=45 far=90 seconds=9 vsync=1
-play new scene=5 sim=1 dist=45 far=90 seconds=9 vsync=1
-play dome scene=6 sim=1 dist=45 far=90 seconds=9 vsync=1
-play flak scene=7 sim=1 dist=45 far=90 seconds=9 vsync=1
-play blades scene=8 sim=1 dist=45 far=90 seconds=9 vsync=1
-play every scene=9 sim=1 dist=45 far=90 seconds=9 vsync=1
+try nodepthfirst depthfirst=0
+try nosolid solid=0
+try notrees trees=0
+try noground ground=0
+try overtest overtest=1
+try finish finish=1
+try nocanopy canopy=0
+try noshadows shadows=0
+try nossao ssao=0
+try res50 res=50
+try res75 res=75
+shot y60
+shot y150
+shot y240
