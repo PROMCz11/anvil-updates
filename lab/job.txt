@@ -1,35 +1,29 @@
-job 017-seen
-need 0.2.10
-note how much of the grass and the creek reaches the screen, from twelve directions, with one thing switched off at a time
-frames 8
-warm 4
-rounds 0
+job 018-lost-draws
+need 0.2.11
+note which draw loses grass and creek, and the cheapest thing that brings them back; what a view full of woods costs
+frames 16
+warm 6
+rounds 1
 seen
-base quality=1 res=60
-view y0 scene=0 sim=1 x=45 z=30 dist=80 pitch=30 yaw=0
-view y30 scene=0 sim=1 x=45 z=30 dist=80 pitch=30 yaw=30
-view y60 scene=0 sim=1 x=45 z=30 dist=80 pitch=30 yaw=60
-view y90 scene=0 sim=1 x=45 z=30 dist=80 pitch=30 yaw=90
-view y120 scene=0 sim=1 x=45 z=30 dist=80 pitch=30 yaw=120
+base quality=1 res=50
 view y150 scene=0 sim=1 x=45 z=30 dist=80 pitch=30 yaw=150
-view y180 scene=0 sim=1 x=45 z=30 dist=80 pitch=30 yaw=180
-view y210 scene=0 sim=1 x=45 z=30 dist=80 pitch=30 yaw=210
-view y240 scene=0 sim=1 x=45 z=30 dist=80 pitch=30 yaw=240
-view y270 scene=0 sim=1 x=45 z=30 dist=80 pitch=30 yaw=270
 view y300 scene=0 sim=1 x=45 z=30 dist=80 pitch=30 yaw=300
-view y330 scene=0 sim=1 x=45 z=30 dist=80 pitch=30 yaw=330
+view woods scene=1 sim=6 dist=110 pitch=22 yaw=147
+view all scene=9 sim=9 dist=90 pitch=34 yaw=-76
 try base
-try nodepthfirst depthfirst=0
-try nosolid solid=0
+try noflush flush=0
+try flushgrass flush=2
+try flushboth flush=3
+try afterfirst flush=4
+try finish flush=0 finish=1
+try waterfirst flush=0 waterfirst=1
+try noapron flush=0 apron=0
+try unbind flush=0 unbind=1
+try chunk1 flush=0 chunks=1
+try chunks12 flush=0 chunks=12
+try novtf flush=0 def.X_NOVTF=1
+try notreesfirst treesfirst=0
 try notrees trees=0
-try noground ground=0
-try overtest overtest=1
-try finish finish=1
-try nocanopy canopy=0
-try noshadows shadows=0
-try nossao ssao=0
-try res50 res=50
-try res75 res=75
-shot y60
 shot y150
-shot y240
+shot woods
+shot all
