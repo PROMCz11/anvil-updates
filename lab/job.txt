@@ -1,6 +1,6 @@
-job 003-smoke-layer
-need 0.1.4
-note big smoke at half size, shadow and light tiles, one pass for edges and sharpening; two experiments on what the driver likes
+job 004-short-shaders
+need 0.1.5
+note shaders rewritten to fit the chip's 16 wide mode; the grade as a table; where the processor's time goes
 frames 28
 warm 8
 rounds 2
@@ -10,28 +10,23 @@ view war scene=4 sim=10 dist=60
 view far scene=4 sim=10 dist=190
 view brawl scene=4 sim=14 dist=30 pitch=30
 try base
-try oldsmoke halffrom=0
-try notiles tiles=0
-try plain def.X_PLAIN=1
-try onekind def.X_ONEKIND=1
-try flatsolid def.X_FLATSOLID=1
-try flatground def.X_FLATGROUND=1
-try norelief relief=0
-try allrelief def.RELIEF_FROM=0.06
 try noshadows shadows=0 canopy=0
-try nocanopy canopy=0
 try nolights def.X_NOLIGHTS=1
-try oldnoise noisemip=1
+try flatground def.X_FLATGROUND=1
+try flatsolid def.X_FLATSOLID=1
+try norelief relief=0
 try noocclusion ssao=0
-try nobloom bloom=0
 try noedges fxaa=0
-try nosharpen sharpen=0
+try nograss grass=0
 try noeffects effects=0
+try quarter halffrom=70
+try res60 res=60
 try res75 res=75
 try res100 res=100
 shot war
+shot far
 shot brawl
-shot brawl crop=1
+shot close crop=1
 water
 play war scene=4 sim=1 dist=35 far=150 seconds=14
 play paced scene=4 sim=1 dist=35 far=150 seconds=8 vsync=1
