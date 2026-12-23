@@ -1,6 +1,6 @@
-job 010-smoke-edges
-need 0.2.3
-note more smoke at half size and a higher edge threshold are the default now; the views from the first report again
+job 011-depth-first
+need 0.2.4
+note machines put down their depth first; is grass before the ground cheaper too
 frames 24
 warm 8
 rounds 2
@@ -9,14 +9,13 @@ view close scene=1 sim=3.5 dist=22 pitch=24
 view war scene=4 sim=10 dist=60
 view far scene=4 sim=10 dist=190
 view brawl scene=4 sim=14 dist=30 pitch=30
+view blades scene=8 sim=5 dist=40 pitch=24 yaw=-70
 view all scene=9 sim=9 dist=90 pitch=34 yaw=-76
-view fort scene=7 sim=6 dist=60 pitch=22 yaw=-72
 try base
-try half128 halffrom=128
-try half40 halffrom=40
-try edge125 def.X_EDGE125=1
-try noao ssao=0
-try nosolid solid=0
+try nofirst depthfirst=0
+try grassfirst grassfirst=1
+try nolights def.X_NOLIGHTS=1
+try coarse pxpertri=5
 play war scene=4 sim=1 dist=35 far=150 seconds=12
 play all scene=9 sim=1 dist=35 far=150 seconds=14
 play allpaced scene=9 sim=1 dist=35 far=150 seconds=10 vsync=1
