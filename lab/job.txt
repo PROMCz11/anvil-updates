@@ -1,6 +1,6 @@
-job 023-wings
-need 0.3.3
-note the black shore against the valley (takes over jobs 020 to 022), whether sea and grass are really drawn, and what the new units cost
+job 024-third
+need 0.4.2
+note the black shore against the valley, whether sea and grass are really drawn, and what the third wave costs (takes over job 023, which was parked)
 frames 20
 warm 6
 rounds 1
@@ -9,23 +9,24 @@ base quality=1 res=60
 view beach map=1 scene=4 sim=10 dist=60
 view sea map=1 scene=0 sim=1 x=10 z=-50 dist=80 pitch=20 yaw=-80
 view cliff map=1 scene=0 sim=1 x=0 z=30 dist=80 pitch=26 yaw=90
-view lineup map=1 scene=10 sim=2 dist=41
-view wall map=1 scene=11 sim=8 dist=64
+view circuit map=1 scene=16 sim=6 dist=60
+view smithy map=1 scene=18 sim=6 dist=60
+view airwing map=1 scene=20 sim=8 dist=90
 view shoreall map=1 scene=9 sim=9 dist=90 pitch=34 yaw=-76
 view war scene=4 sim=10 dist=60
-view all scene=9 sim=9 dist=90 pitch=34 yaw=-76
 try base
 try res50 res=50
 try nosea water=0
-try noground ground=0
 play shorewar map=1 scene=4 sim=1 dist=45 far=110 seconds=12 vsync=1
-play shield map=1 scene=11 sim=1 dist=45 far=110 seconds=12 vsync=1
+play circuit map=1 scene=16 sim=1 dist=45 far=110 seconds=12 vsync=1
+play smithy map=1 scene=18 sim=1 dist=45 far=110 seconds=12 vsync=1
+play gallows map=1 scene=19 sim=1 dist=45 far=110 seconds=12 vsync=1
+play airwing map=1 scene=20 sim=1 dist=60 far=130 seconds=12 vsync=1
+play quiet map=1 scene=21 sim=1 dist=45 far=110 seconds=12 vsync=1
 play shoreall map=1 scene=9 sim=1 dist=45 far=110 seconds=12 vsync=1
-play shield50 map=1 scene=11 sim=1 dist=45 far=110 seconds=12 vsync=1 res=50
-play ladle map=1 scene=12 sim=1 dist=45 far=110 seconds=12 vsync=1
-play storm map=1 scene=14 sim=1 dist=45 far=110 seconds=12 vsync=1
+play smithy50 map=1 scene=18 sim=1 dist=45 far=110 seconds=12 vsync=1 res=50
 play valleywar scene=4 sim=1 dist=45 far=110 seconds=12 vsync=1
 shot beach
 shot sea
-shot cliff
-shot wall
+shot smithy
+shot airwing
